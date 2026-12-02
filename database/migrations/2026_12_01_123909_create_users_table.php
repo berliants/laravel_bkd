@@ -6,9 +6,7 @@ use Illuminate\Support\Facades\Schema;
 
 return new class extends Migration
 {
-    /**
-     * Run the migrations.
-     */
+
 public function up(): void
 {
     Schema::create('users', function (Blueprint $table) {
@@ -19,14 +17,12 @@ public function up(): void
         $table->boolean('is_active')->default(true);
         $table->timestamp('last_login_at')->nullable();
         $table->timestamps();
-        // Tambahkan password karena di soal seeder minta password terenkripsi
+
         $table->string('password'); 
     });
 }
 
-    /**
-     * Reverse the migrations.
-     */
+
     public function down(): void
     {
         Schema::dropIfExists('users');

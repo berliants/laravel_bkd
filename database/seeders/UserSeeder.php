@@ -13,27 +13,27 @@ class UserSeeder extends Seeder
     {
         $faker = Faker::create('id_ID');
 
-        // 1 Admin
+        // 1 admin
         User::create([
             'name' => 'Admin Utama',
             'email' => 'admin@example.com',
-            'password' => Hash::make('password123'), // password terenkripsi
+            'password' => Hash::make('password123'),
             'role' => 'admin',
             'is_active' => true,
         ]);
 
-        // 5 Operator
+        // 5 operator
         for ($i = 0; $i < 5; $i++) {
             User::create([
                 'name' => $faker->name,
-                'email' => "operator{$i}@example.com", // pastikan unik
+                'email' => "operator{$i}@example.com", 
                 'password' => Hash::make('password123'),
                 'role' => 'operator',
                 'is_active' => true,
             ]);
         }
 
-        // 20 User
+        // 20 user
         for ($i = 0; $i < 20; $i++) {
             User::create([
                 'name' => $faker->name,

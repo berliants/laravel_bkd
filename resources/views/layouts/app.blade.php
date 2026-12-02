@@ -1,20 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aplikasi Absensi</title>
-    
-    @stack('styles')
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aplikasi Absensi</title>
 </head>
+
 <body>
-  
-    @include('layouts.navbar')
+  @include('layouts.navbar')
 
-    <div class="container mt-4">
-        @yield('content')
-    </div>
+  @yield('content')
 
-    @stack('scripts')
+  @stack('scripts')
 </body>
 </html>
