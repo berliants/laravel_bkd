@@ -33,7 +33,7 @@ class UserSeeder extends Seeder
             ]);
         }
 
-        // 20 User biasa
+        // 20 User
         for ($i = 0; $i < 20; $i++) {
             User::create([
                 'name' => $faker->name,

@@ -1,12 +1,12 @@
 @extends('layouts.app')
 
 @section('content')
-<div class="card">
-    <div class="card-header">
+<div>
+    <div>
         <h4>Daftar User</h4>
     </div>
-    <div class="card-body">
-        <table class="table table-bordered table-striped">
+    <div>
+        <table>
             <thead>
                 <tr>
                     <th>No</th>
@@ -24,17 +24,17 @@
                         <td>
                             {{-- Directive Blade untuk Badge --}}
                             @if ($user->role == 'admin')
-                                <span class="badge bg-danger">Admin</span>
+                                <span>Admin</span>
                             @elseif ($user->role == 'operator')
-                                <span class="badge bg-primary">Operator</span>
+                                <span>Operator</span>
                             @else
-                                <span class="badge bg-secondary">User</span>
+                                <span>User</span>
                             @endif
                         </td>
                     </tr>
                 @empty
                     <tr>
-                        <td colspan="4" class="text-center">Belum ada data user.</td>
+                        <td>Belum ada data user.</td>
                     </tr>
                 @endforelse
             </tbody>
